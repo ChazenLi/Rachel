@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RF25 · 路线评审工作台</title><link rel="stylesheet" href="workbench.css"></head>
+<body>
+<header><div><strong>RF25 · 路线评审</strong></div>
+<div class="tools"><label>评审标识 <input id="assignment" placeholder="例如 R01" maxlength="16"></label><a id="usage-guide" href="使用说明.html" target="_blank" rel="noopener">使用说明</a><button id="language">English</button><button id="backup">下载进度</button><button id="restore">恢复文件</button><button id="folder">连接保存文件夹</button><button id="lock" class="primary">最终锁定与导出</button></div></header>
+<div id="status" role="status">正在加载路线…</div><div id="error" role="alert" hidden></div>
+<div class="workspace"><nav id="cases" aria-label="目标案例"></nav><main>
+<div class="case-header"><section id="target"></section><div class="case-controls"><div id="candidate-tabs" class="tabs"></div>
+<div class="view-tools"><button id="compare">横向比较路线</button><button id="focus">路线专注模式</button><label>路线区宽度 <input id="width" type="range" min="40" max="75" value="58"></label></div>
+</div></div><div id="reading-bar" hidden></div><div id="panels"><section id="route" aria-label="候选路线"></section><aside><div class="aside-tabs"><button id="assessment-tab" aria-selected="true">评分</button><button id="si-tab" aria-selected="false">查看 SI 原始证据</button><button id="close-assessment" hidden>收起评分</button><button id="return-reader" hidden>继续阅读</button></div><section id="assessment"></section><section id="si" hidden></section></aside><section id="si-reference" hidden aria-label="SI 对照"></section></div>
+</main></div>
+<dialog id="zoom"><div class="image-tools"><button id="close-zoom">关闭 / Close</button><button data-image-scale="minus" aria-label="缩小图像 / Zoom image out">−</button><input id="zoom-size" aria-label="图像宽度 / Image width" type="range" min="200" max="3600" step="10" value="1200"><button data-image-scale="plus" aria-label="放大图像 / Zoom image in">＋</button><button data-image-scale="fit">适应窗口 / Fit</button><span>滚轮滚动 · Ctrl+滚轮缩放 / Scroll · Ctrl+wheel zoom</span></div><div class="zoom-scroll"><img id="zoom-image" alt="放大原始图" draggable="false"></div></dialog>
+<button id="quick-score" hidden>打开评分</button>
+<dialog id="comparison"><div class="reader-header"><h2 id="comparison-title">候选比较</h2><button id="close-comparison">关闭</button></div><div id="comparison-choices"></div><div id="comparison-content"></div></dialog>
+<dialog id="graph-dialog"><div class="reader-header"><div><h2>路线阅读器 / Route reader</h2><span id="reader-context"></span></div><div><button id="reader-si-toggle">SI 对照</button><button id="reader-score">返回评分 / Scoring</button><button id="close-graph">关闭 / Close</button></div></div><div id="reader-body"><div id="graph-content"></div><section id="reader-si" hidden aria-label="SI 对照"></section></div></dialog>
+<dialog id="lock-confirm"><h2>最终锁定 / Final lock</h2><p>锁定全部案例后，评分、排名和初判不可再修改。请先检查路线与评分。研究者只需回收此最终答卷。<br>All assessments become read-only. Return the single final answer to the organizer.</p><button id="cancel-lock">返回检查 / Cancel</button><button id="confirm-lock" class="primary">确认锁定并导出 / Confirm</button></dialog>
+<dialog id="completion-check"><div class="reader-header"><h2 id="completion-title">尚未完成</h2><button id="close-completion">返回评审</button></div><div id="completion-items"></div></dialog>
+<input id="restore-file" type="file" accept=".json" hidden>
+<script src="contract.js"></script><script src="data.js"></script><script src="route-layout.js"></script><script src="reader-camera.js"></script><script src="workbench.js"></script>
+</body></html>

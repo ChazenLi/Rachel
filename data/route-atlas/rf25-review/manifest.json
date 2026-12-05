@@ -1,0 +1,440 @@
+{
+  "schema_version": "rf25-workbench-binding/v3",
+  "version": "route-reader/v3.10-usage-guide",
+  "release_status": "DRAFT_NOT_FOR_FORMAL_SCORING",
+  "routes_sha256": "4bd3735229378adce75b4b30227a5e49744492c9eb6a1dd22fc609f799cfa935",
+  "original_evidence_sha256": "284e4b787f3df6558fb1540e2db0a6d276c8966a02ba27bb674371050d944fdf",
+  "corrected_evidence_sha256": "2381502832ec02aa520850a380a1b3f84a67548210bb22519ed531bf64f701a3",
+  "evidence_sha256": "806610fc6c8384d1f924cbd9a11d7c14c11a8386d91bcb526f2dee478bf52af2",
+  "public_data_sha256": "061562958cce643e11039800dd97f754786bfce32407a70e0272e812cccbf46f",
+  "si_assets": {
+    "SI/case_001.pdf": "74d78bc8fc3e903900baa23185b110fbd59ca6d4a4a1f03a0950f4adbb89bd8b",
+    "SI/case_002.pdf": "5ea51b1bcabfafc9ace8223a50be03185f9526d72773cc6941a3dd4d4d70a6c7",
+    "SI/case_003.pdf": "7eb17fb3d80e8fe6cf375bca5088a7e888c24e1c2dbf505f503ddc56d64351cf",
+    "SI/case_004.pdf": "aea9050e4072d0e577401256b49576c49227b77e353d7718e4e6adb7fd96a1d6",
+    "SI/case_005.pdf": "c5e35b15418f3d8db7b536e1f5dac0f05eff9baee7a2dccb4c9f4621209cb1e0",
+    "SI/case_006.pdf": "6972344cdfee53edc557046bcbda2fc5c0a469f93eeb692f8cc065e3d8fcfe87",
+    "SI/case_007.pdf": "f0a150e7fb5b96f12b8e0131b2679a40af50284ce45c3d0550457f56367e4231",
+    "SI/case_008.pdf": "a7c0e940bde31f1268da24962464f2221f895aec108d2a38d95afb3294ff7c36",
+    "SI/case_009.pdf": "3ebf12ac6ee158c69a657507ee8aa0d958075b75a970c8346fc58bafb7d23ab6",
+    "SI/case_010.pdf": "43a6e776478996cc77e53c127279d0cf762548708a7eec36d89a9d675f44b947",
+    "SI/case_011.pdf": "140514b87b7a5162108bd4612136d053b2c657d91665bc8cdfdf88eac1dd3332",
+    "SI/case_012.pdf": "bcceaa55c1e75c427a6c1ea1d1c72118aef8c34d70010340d8de719470f39e17",
+    "SI/case_013.pdf": "15f1f9ed5e82c71533d67c07fff3f88b14a9216286c838bc67fecfb5ef8b898e",
+    "SI/case_014.pdf": "4cb7a95d6ff7aec073a119c487fae2a8cccdc3f4df9b23bff8a4cc1ab054e46b",
+    "SI/case_015.pdf": "775f04cd59f9cf4d046efa24f05eb418939558f02f96b6353d1cf2cdff03bece",
+    "SI/case_016.pdf": "0329ca23bc1f47974b5390e1f72c4d79f615c935b632a56b70bd4631dc067f9e",
+    "SI/case_017.pdf": "c2cb199ca53ccd952c1c0e397bb8f68ef803a3a882ad61be1037104b62eb1e70",
+    "SI/case_018.pdf": "56e62a718275093c8866e398b3c9b76f5da401c4aba4f1fbbe0e444914c72f19",
+    "SI/case_019.pdf": "17865989fd12a851f016ffbc6be4134319e46915e859db0a75402af04d9d6259",
+    "SI/case_020.pdf": "ce7110b62cb456999f808d03f8aa5d01bb94ce3573244a73d5d1ba6b75b7adce",
+    "SI/case_021.pdf": "6210aee9250ebace127f78f1d839ffcc75ea72037328f6d9bdeffa3bc0208c7b",
+    "SI/case_022.pdf": "93c3ce6788f252bee8a24d86ab51fa9b5c8758e90a6ebb6a51146a7f182de176",
+    "SI/case_023.pdf": "4fbe25a66dca0e769c3aa2a9dfd87f1e1106b9733c605ab6e53caea7830b93e7",
+    "SI/case_024.pdf": "6980d9d1ec4b9c4743821a7b5efe2fd99d86c9ec37b743ba1f082d46d1df1cfd",
+    "SI/case_025.pdf": "fa21decd049247b1071d74815f86508e1715cd5f7ca0048019c86963d3011659",
+    "pages/case_001/p004.png": "c54aca08e676be793fded3d7913205b32c2223e2862724ca86dfa9cfce856cf4",
+    "pages/case_001/p005.png": "daf30dba3f3776683b1bedc0cfbccbe346425c5311588b478cc9b710c0027fac",
+    "pages/case_001/p017.png": "ecb7428e151b5ec02b29b0b7dd54fe0c4a70927bda13a180373d9be42c403cef",
+    "pages/case_001/p028.png": "207b869345810352603bce03a36a49283f69d80c60148574999c2534cfa04237",
+    "pages/case_002/p004.png": "b3520045909618d2b0bfc4bf72f18f2d7cf6cc566f43620ed0917afe14a8f202",
+    "pages/case_002/p005.png": "cdf1e742722538504647be7062d8a44237398f4fe91d53a62e689a95faebc6a8",
+    "pages/case_002/p006.png": "7333a5d19a610dc097d405c60b24d750ab5617f3de007a2a7c2f994e471ca2f6",
+    "pages/case_002/p008.png": "58f914a8fd622901fcc08a01d2f0d1f56b173de590b52479f95a39f40dcd1561",
+    "pages/case_003/p003.png": "3540f753b800ae495f149bb41fb9e5ed412c834b4e936312d1f45bd363837f56",
+    "pages/case_003/p004.png": "dd376cce1c9f754667ae95cd365b15dcf8d6a65635205e9aa50a0fc484122eda",
+    "pages/case_003/p005.png": "d65fa657bfa1b98e4ebe01b534e65c61fcc3ab1b9d421038f77c6babb67b32e6",
+    "pages/case_004/p005.png": "9bc0b2b336a5275ac2c7a836c93e251ab59d85fa280a5fb044d193fea81cfee3",
+    "pages/case_004/p006.png": "e9827168036f70170fa019688201e7d1847911d9393a8e59308d462fe2681d9f",
+    "pages/case_004/p029.png": "5daa0dcbf08927b7a7153de44d97cf775d8aa8f89068c5f62a4f84c30eb13e98",
+    "pages/case_004/p030.png": "b590c1694e2e5b13fbbc00ae581717684b02e6932a0f3e2bb120fc472ce668a9",
+    "pages/case_005/p032.png": "474a5b8c529046e45cff8deffc78539e9028661ef6ec3b9874ef8f6fbd84b66f",
+    "pages/case_005/p033.png": "f17abf3cb920ba4e56fd073e9f24d091de8aadc96d14c163b88d107b31b637a5",
+    "pages/case_005/p034.png": "ca0c53a234b2af6ac162111dbcc961d378f70dcb47860219bf43867906f84098",
+    "pages/case_005/p035.png": "776ac1596d5a792f92c5036b5171b6b8001d608af03a9b4a94e937e239d2738f",
+    "pages/case_006/p011.png": "a79e5600353cc69e61c58146a08bc6391f1d64dc77f734017324add48d64786f",
+    "pages/case_006/p012.png": "890a54119659ee97888aa984b3b0c9205d5aefc32c4de90d6da8b23909f9d2b3",
+    "pages/case_006/p021.png": "2818019c5ae13a5b2205cf9557b0feea75f57151f2b6e3a5986ef67c35b4f8ae",
+    "pages/case_006/p055.png": "8fa840762dc71f69e82ba29add1c91d1169152c933d5f4c92a6ce3aa8cdcaa99",
+    "pages/case_007/p037.png": "1d5ddf45d7082d14d121f907adfaafae35251b333e523b58f10c312776dd6389",
+    "pages/case_007/p038.png": "38cbddfc4d19ab9d21576eb23f363db79ab2179b8dd85ab095329d39d98d57ca",
+    "pages/case_008/p010.png": "317f66867bf90726641505c546af3d03700ac62cf820352d24837f2a8d4308b1",
+    "pages/case_008/p011.png": "5eb0db475e88d997e592f644aa84e46303188dda3fc5d1eb5542b1e07bbc8fa0",
+    "pages/case_008/p015.png": "64a5f7e15da0f11263fb4e857b3647fc73b3f68b2087a355245e0e533dc3a9b1",
+    "pages/case_009/p003.png": "4b53166de8308fbf02630d559db00259eae8a09a67c48cb6c2c3f48fd6954493",
+    "pages/case_009/p004.png": "38593dd2901a1dadd40526e9dc6407053870ecb4da891ff4b7ac48f5951d17f5",
+    "pages/case_009/p005.png": "e0cff5c7cad16599789af0682a9397f124028b9b6aebfef4db2336fcb656b0f0",
+    "pages/case_010/p005.png": "bf6b4213587465a4d501a1cde09f225d15ff454dcbefe5172895526cbb2a46d4",
+    "pages/case_010/p006.png": "9760986045b6b19d6bd4d44d050ec668e3be862f3d015b995ce4071ad1d6e655",
+    "pages/case_010/p017.png": "eb3a634dc20341ecdd6cd2e1a20a0d7ff36546ed96a5a65712d0aa8d5d414663",
+    "pages/case_010/p018.png": "2188a6d7e3c472129cb8625976754e466b1f1ac4b51cc91796856a7f1a16d8bd",
+    "pages/case_011/p017.png": "1920805331b9a7c8b8a9c61f7745f205f9686a46cd4315c33c00456b76ff8fd7",
+    "pages/case_011/p018.png": "1b588f04df43e87fa689305c6f8654d508fa55ec9c64deb5918688ebf72bed68",
+    "pages/case_011/p020.png": "152bb9546ca49a3308d5f6604adbcd29a4be3e5a4fa36804894fe1608ba72dfd",
+    "pages/case_012/p002.png": "8a62b11e48378dbc8ae75e457eb98331252510e2e0f6d044f6377a73adfc708c",
+    "pages/case_012/p003.png": "097523cfb54dc3e7537e0d2d462c4153be9766c324165830e99f7e38258e3597",
+    "pages/case_012/p004.png": "8c2f0d3ff4c0a1fa996da2704830ece678fb660950bd4d6de7623b470a6dcadd",
+    "pages/case_012/p009.png": "854954b3912380a98e1f5968afa64e7b9c0793220b6d81d0ccdfd98213e7d520",
+    "pages/case_012/p010.png": "1575f83eab31d4a597b6379bfaf31afbc79572189fc56d7e1d537a1bd8db577c",
+    "pages/case_013/p014.png": "cb7d1dfefeac5c5e5ac75d584c7e1a277f459e872247c2cb27e7c64dee723a49",
+    "pages/case_013/p015.png": "c2386d8c0254021c5870499cf8f9c9016c5579a7ef2a631bd0a74e8c866169aa",
+    "pages/case_013/p016.png": "d3defb4555b23349ff014ce01148aa44bb10389a75d1533e8b4a7c4486b03703",
+    "pages/case_013/p031.png": "5899534ccd09c4a83dc852ff9a2298f958e1fb4a63a40e023c6150b5033d7b20",
+    "pages/case_013/p032.png": "95a695598b8c9cd55a3b44cd20169aa563bcdf03fa6f15942251efd885019549",
+    "pages/case_014/p009.png": "9b96082368d0e00ae7c43417d539e59e0a9cc058be724f96157630608428e139",
+    "pages/case_014/p010.png": "714ee22749744fb5114de0826956cab0a4d07c20026cec40954aaa70aec2e619",
+    "pages/case_014/p020.png": "473bb2873ecc9d45934b45ffdf0377b4cbc194c344956904fc5491b8f36e856d",
+    "pages/case_015/p013.png": "41b0d24816ec07eb52ed23950d190b72fe731418a720307f556a3c7ef1afd03a",
+    "pages/case_015/p014.png": "5f53f5f1e93d10d81796455467c73a0c3af0918c03e58f4ed55319f461da97d6",
+    "pages/case_015/p015.png": "567013e2ad27726969deae4bb44181f8954d3717a74adaaa2a8be16098a51e2a",
+    "pages/case_015/p016.png": "bd9faa394ba53b8adc9955079cb2979270a3b641eaa42ec91a6b6a2cc9cfeb0f",
+    "pages/case_015/p017.png": "207c2397f6dfa374dc30754955ddc04d96590e20063ebf24b500eac53f938297",
+    "pages/case_015/p018.png": "536f4aaaf4a0c9c5df847f4f478677fec2ac2f469e65513446de6574ac4d47e8",
+    "pages/case_016/p006.png": "625cafaabfdf1fef6f630962fcb3c9fc15be33ae646b49927cad1c639d34e82d",
+    "pages/case_016/p007.png": "99ace8e633b72e768b6e2d968920df2c6a489e37d290cbd574b1b7c8292ceee0",
+    "pages/case_016/p008.png": "80aba9b30db3c7435b9864424b6af4631034a94a1ee3b80b46d5c9a228807ea6",
+    "pages/case_016/p009.png": "04e898b98672f61134782026728c4e5eb4424057edc90de92e145782c7cd16a0",
+    "pages/case_016/p010.png": "96a62ce4d9c8e513d8c159d3d57af41ced7423b705201f02ab7f3c3479dd8aab",
+    "pages/case_017/p018.png": "5b0b7103e7df86924835d4b2ac5a40d57e17cecc7ec4693fdf6f9d9e9507ccda",
+    "pages/case_017/p020.png": "b70a89451470ce6f247ba49ad685f5c23416a6932872564228fc0978078c2d3c",
+    "pages/case_017/p069.png": "b358321dac86293aa16f9f4ce6919241094b4c24d158a22e3e5bd818d8ac5aae",
+    "pages/case_018/p030.png": "b5663501a86cff3275188d36851d9ce7232e18fcd678ffeb3b53bfeaa3f1184c",
+    "pages/case_018/p032.png": "94d0b1d31e3fe53983a68d94cfd9aebe35439ae5fa4b0336ae914de54313743d",
+    "pages/case_018/p037.png": "29d2db9d34ded72237f69c1c5d7eb49e4244e657fef5770ef225659cac6a1e8d",
+    "pages/case_018/p045.png": "46c2c5de4bd4a5407000879eb7cdf9ac93c02e5631a48b0739bc42bb53a9c10f",
+    "pages/case_018/p046.png": "561f78b6d5b73fa5cfeb2663b0d66006c0fb9561229097a46b716fe223dbd3f3",
+    "pages/case_018/p047.png": "d2a3093d359fbad4091b3ec9059a490561aecff342091f19477ae9a822a544b2",
+    "pages/case_018/p053.png": "20d4470557a4ee46e0f4b295fe58b67c54d7aaeee50e58db7b41e5c2e08c834a",
+    "pages/case_018/p054.png": "65087f460071e0e11d65db1ce43d88e454745dd5f9a844b55d1cb22ccf9c08c0",
+    "pages/case_019/p007.png": "77d95d3a188d818c40b023ca488981d20ea399399a6840b6e97b87a8aa53023e",
+    "pages/case_019/p008.png": "accdcc206903d7dab26969edd04ca011e16d18a72910a31fed4e1284095008fb",
+    "pages/case_019/p009.png": "067fd9a8a316aba2cab557ac6066e2b31b2cea792cff445907c8a9543e33a854",
+    "pages/case_019/p010.png": "747cafb5695d87cce32d471b0dafd2633138e5b5099c752df75cae9ce761d86e",
+    "pages/case_019/p011.png": "836e94771cee72bf5041640737960b0727899b9c144fbdd49bbce041e24837e8",
+    "pages/case_019/p013.png": "20508f84d94f858c37708715f9a354cde01223107c8bf57ed86d235247e3ad35",
+    "pages/case_019/p014.png": "5e2e547b3a7db53bd4d47030da9bc1ba3d13ca31ca2a3e42ad36ba68a7d48915",
+    "pages/case_019/p015.png": "3145213380dccd35c739c581e879e8d1797aab36025749bcecbdde0b35cc67c5",
+    "pages/case_019/p016.png": "87ad681f4650fb2aed347ca00102fc502d077ceef03ebee74d458d6daac1ee40",
+    "pages/case_019/p017.png": "ff27b08c20752862907cb89530c1c03c146850bb9e23ee945d33e642a93eb25a",
+    "pages/case_019/p018.png": "5862c138b64c1e9a218f94954af87e6077342091494109aa8907e40cb9830e4b",
+    "pages/case_019/p019.png": "8ee2338db1ad97a4e24c00bd30e39eb2d61aa98473588baf5febf6d4e14eacbf",
+    "pages/case_020/p003.png": "99be8fc5ec4fa5c1812830d621ed3d89f8dd6f4e998151c23027ed8a1106e4ee",
+    "pages/case_020/p004.png": "dfc87c8d1eed7694161ba267390c55a02cc63eb9f73e39a0173b2633f0b7b84e",
+    "pages/case_020/p005.png": "73c04d580d12d201745e23691de568bb35ca226d7b3ee32798368e231db32446",
+    "pages/case_021/p003.png": "417d474408dc46a1bf6f786d3ca46f058beff006d79338c0e5aa7d136ff10ab6",
+    "pages/case_021/p004.png": "74073f462180670e968493098094a9c8cc1c4b9964ba98eed9504edacef544fe",
+    "pages/case_021/p005.png": "e5d4747dfba472be51c16fc6dc439c5c14c1c9ad1f6b8fc0db1023686e597c3d",
+    "pages/case_021/p006.png": "8cae7da4e4a80795d3c7167fff2c7645f1ceeb59406a822e05e66178bd0c2703",
+    "pages/case_021/p017.png": "25abf0b5af1e637939ed71ef8b166ef41614fcf875c1f17af7ea53032a3f8de8",
+    "pages/case_022/p003.png": "e76c57cfa5ea66a1f2188524bcafa8d14bfe34751d93c7a735140c0fd130a852",
+    "pages/case_022/p004.png": "0ca60eef71c885b226e4185d148eff5f2105e44102bd3270a09bccc69c8cb89c",
+    "pages/case_022/p005.png": "d2a0f5c59b913544f8193774e049cf54524132eb892c007896685debfb3e2779",
+    "pages/case_022/p006.png": "c32440af2455a02fe2f130d34262773b0ecb8449576e488454059f31105c4441",
+    "pages/case_022/p027.png": "71571e5dd25384968ff4bef6730fe6cde6a8f48f5b31f41f1952c21555228b17",
+    "pages/case_022/p028.png": "067b92107f754a72cd631ea2bf2905c3f551400450a23f183ccfe47bbeb0fd95",
+    "pages/case_023/p017.png": "23f4d3785c35b064818e82d02ac6f3dc312980adbcfbcae6ee4f75dc8bbea700",
+    "pages/case_023/p023.png": "3e901bd1d205d03ccea1fc652c41d689d72e928364abf2935da2febb59ac15c3",
+    "pages/case_023/p024.png": "6062d45efd7c541c3caca924d8c9e67c664f89da4d0271de95dcfdbea1328247",
+    "pages/case_023/p047.png": "a4c630795ed5a05142f5a6651bfe3657aeb6a3406a16d3b52cf012115ac22e21",
+    "pages/case_024/p004.png": "27942f44db0c98b4f9adbca1abda8c978269c00c98018d51584ffe35f4996ab9",
+    "pages/case_025/p020.png": "848701eee7d4350a500b41715ef177942183540cc0e7bf8ad27d22d3ef003549",
+    "pages/case_025/p021.png": "271ed6dc2b37de2e7aad24056cb62613c57afa9ce14ccf12c0e7554dd6c890d9",
+    "pages/case_025/p025.png": "887beec7071f868b60fa98e6bbb495e555dd0149ff7734d0891e926b386f9c92",
+    "pages/case_025/p027.png": "33b48fc0239666ef00f445d9fa2b208204cc7017bd002283733e5f81e1352816",
+    "pages/case_025/p028.png": "22370f9af753d8328ff503cb09c68dd194c63a839c086307ead69dd0fb7f77e7",
+    "excerpts/case_001.pdf": "bc8e0d9e6eb4e81cf2c48ed8806e586ef4df7e2b05e4e574d3e178f43c82e782",
+    "excerpts/case_002.pdf": "ec1c9356de5c94d9c9b1f7dcb83b85ba9d10188b22a8ae585bde2e413c40aaf6",
+    "excerpts/case_003.pdf": "dc67dce830caf4f7a16d8deea3a592a525f605e745b3af1b3d9133a400f6b9c4",
+    "excerpts/case_004.pdf": "c2497239dbf103e79151db46e9be8c9d414a117c1bb5e8c7114d22160ad8ac2c",
+    "excerpts/case_005.pdf": "94fbfebddb6ec07b4dd4f6acdf01ed0f9c117d96cff4bc8c7742fa735539a6f5",
+    "excerpts/case_006.pdf": "42721c32697c432e893e37918a8dfa16198d40cf68a9e84619687e7989101a7b",
+    "excerpts/case_007.pdf": "ce6b6eb09ca03ceb63ce38e45191ac16bff7d7a5ff4a98d2c866b0b80acb45bb",
+    "excerpts/case_008.pdf": "a9a874fd05e8965c6e582af911f5ceb768df4a3765aed1e88ec1c2f5dfa82cab",
+    "excerpts/case_009.pdf": "f234d0d6fb77859180c2fa1b1218f511881a5d74b2c297315fb322d5edd2b8cd",
+    "excerpts/case_010.pdf": "e522b4a7c480e167b17d6f9157e11e387350c4b417f4725111600c62255594f3",
+    "excerpts/case_011.pdf": "d7833fb8c692c1ae8dfb29a18109066c948827b59feab82fb66bd3410c1e4fec",
+    "excerpts/case_012.pdf": "4de0b04d40636ab118af12602db978f6f6983b33386bf124ee08be09a7bd9694",
+    "excerpts/case_013.pdf": "a40e3ed2d710ac6c52d6b247e3547fa58a0e19805758e53a65cdb5667f709562",
+    "excerpts/case_014.pdf": "07fee27cd294ae98ad748a5bacf079179655b31543c09302763fda14b2253400",
+    "excerpts/case_015.pdf": "c0185211cacc5daeefc0c171e53ba83f17ef99df6849046261349ceae7e091e3",
+    "excerpts/case_016.pdf": "1c20655b357aff853d7ec7508ccac7871927d54adc524f23ba41e1c63009be31",
+    "excerpts/case_017.pdf": "fd6038e37c862ffd2739a480bff9858b288adb6075f37a96f27a6d2f5d060c8d",
+    "excerpts/case_018.pdf": "bbf6e13fc6e568014def1255998de0835b8f0f7561edb7feedffce5a36ead99a",
+    "excerpts/case_019.pdf": "06edbf2c704d9767e3b77aa841a1414eae3f9c365fe3b964c5c69c68b95ef964",
+    "excerpts/case_020.pdf": "fd28530aae91e6360e593a38a7b0eb2a3dc5a1d2a0310f1e7781510b781c3943",
+    "excerpts/case_021.pdf": "342646a1dc92968d2db29cda1bcd693205067e492f5b7345fcb09d315e38bab1",
+    "excerpts/case_022.pdf": "cddb189590fcc3990ee2761a7d5a8e661f10b20b260cec0e58d137f3add14b5e",
+    "excerpts/case_023.pdf": "0b12228646b7bad00ce485cf0ce18a37879c0046ba032226e67d4f01cfa42ac3",
+    "excerpts/case_024.pdf": "831e230d04552789d290b300d069fcac73f16a9b1e9df64e1c61f2131c91480a",
+    "excerpts/case_025.pdf": "65aff272b30680ce4598de53d929abc2b785fd9b73b9cc97f698d9b825623f89"
+  },
+  "ui_assets": {
+    "contract.js": "ad804592743efb234c0c072aed548948c55cf80cb865051ac4414279ef4ce8ad",
+    "reader-camera.js": "d753bf12b7e01337ff731053d6049dc9c0dd49e175627ce02eebe3adca5235f3",
+    "review.html": "b2ed3f39df2816767a24b33e5d5321e272640ccc7b9745f82c58750b1d70fd0d",
+    "route-layout.js": "d9444a997db26166492020b60b06b9c55d2ac13199ba99085b19217efe107796",
+    "workbench.css": "6d4e75cd36a34ccd5b239b204c364e3ec7079aa375f08515b68470c505be162e",
+    "workbench.js": "719b9c5e8186f3c166d4c3b605a536eb6fa787e3af37353f6790e690ba4411db"
+  },
+  "protocol_sha256": "685c872f6a7c1b4d787dc60a61c01da53a6385bea76f15ac0f7a9e446a7aadb3",
+  "builder_sha256": "6ef2dfc43c46d667f20d1144176cdacb01e3028eec9f934ef36894662782e752",
+  "collector_sha256": "270d5415b37ec59f0ffed6acbfeaa6e1a754bff1eb4b8e73b068adbb9ec08284",
+  "archive_compactor_sha256": "53d7b590c504b9ca868996f68fc277715a741c88ad81bd12357ad676ae2bc9c0",
+  "condition_supplement": {
+    "schema_version": "rf25-condition-supplement-binding/v1",
+    "dossier_sha256": "edfaac05db3b7cf5b06a46317e3d30fe9d867b7bd1dd68dbf1549373cf976dec",
+    "assignments_sha256": "7aca14978607e3c13da145884bae60b46420ae74f0b3c067c70a3b1ec78dae42",
+    "profiles_sha256": "36836aad5891131b688d65ccff1c2bc10a07e0414d8b393b5aca6a4fd1ebaa4e",
+    "generator_sha256": "e7c17e99349b7f77399ec79c40981589ae9da951dd2e1839d3feb643b02cec3e",
+    "critical_notes_sha256": "deb3b951755f538ef2da0445d1b007b595a868def3ca93b77ce17a1bcaa37bb5",
+    "public_sha256": "b3adf4a63137b176ba66ea35c9f62b1b7fab123d8d597a211b1a05ce15e3c719",
+    "audit_sha256": "b48484b5046db0f7a2b543daff5aa5ceb37c8b39b159b929e1e4d32f3cf019aa"
+  },
+  "route_revision": {
+    "audit_sha256": "960464ca9da68218ecb7c18142544da3bc15c7cc6f7d637d05ef9388c72f6eb2",
+    "case012_adoption_sha256": "ec192cdb057897b9e88fb07e795a38c061c9c5d828b529e8099adde5e56df513",
+    "case012_adopter_sha256": "b1ac18c0f9d1e7d4eaa7b3fbe7ab51df842d3e22e900536f669b8f7b3c32b279",
+    "case003_boundary_sha256": "945d961651e25d610d9d43a2c317fb57ebbe967e72eba2ba8f67c974351e4a9b",
+    "case003_boundary_generator_sha256": "4bdbbcdb9e206fe66aea4b5de0c2bcf80398d61a51de231ab658bb3e639eac11",
+    "case008_unadopted_proposal_sha256": "091bfcc75ba125ff94ef67f356e5c478998b60916ca27926dce54c545952bbee",
+    "generator_sha256": "13b7fb36fa3a3ebbbe3ab305fe8d1bf0e58459ce5a2abf1df24a9bf590f796fd",
+    "case021_audit_sha256": "662372ca85253ac832455f2fb6578ade1fa788a4ff7d0716d4ccc977499cd843",
+    "case021_generator_sha256": "bfe0a0a7c0715c5644c246d738baf4168ad183bfc36ce7894f576fd5e1a786ad",
+    "case024_audit_sha256": "c041eba8390433aab07fbbb3c0f1948f753584a1e3bebe263b5c20012dd96d60",
+    "case024_generator_sha256": "0b2774c19c12178b61ca0a6bae34a89b34c17f8067dc8bb28ad43bef571af543"
+  },
+  "critical_source_repairs": {
+    "audit_sha256": "9f8835becae5b758a1c4f0f807569b073448d6cd68430785765b10c57e830980",
+    "generator_sha256": "5d70468206ac61b0b26baf7df1a119752634868ffe79d2542c8b261e169c06b6",
+    "topology_generator_sha256": "0129800cb3946ed4482a9be3c3a9c0567da5064c53822c5077b948fe04394e24",
+    "context_sha256": "4e609c675c6fc9eef0869316072089b44e2317be7a56632e85b4b84d9c541653",
+    "original_reference_sha256": "989068c04032c5bc9a3917869ef09760ec46a20d83448b900be2957613c05625"
+  },
+  "route_chemical_review": {
+    "config_sha256": "89dbd3bf0f0f1092a5345888ec860806ddca2dc6e48c554540a50919c9576f6d",
+    "config_hashes": {
+      "rf25_route_review_batch1_latestcase012_checked.json": "06b7c5a1e470c6ba3864b296c481df29bca1a7461d129e1f42bae09a17a62ec6",
+      "rf25_route_review_batch2_carbonfix.json": "df6599d55f677843472e2e0b5cb23740daf64c4328daa39e5281870b15cee2ba",
+      "rf25_route_review_batch3_criticalfix.json": "8f156d26f49af2fc0081ac49af5fa168cc8303aa085b428bff73ca3505ba3eb2",
+      "rf25_route_review_batch4.json": "ebfcd48dd2d577e9877ea640cadacb695856dc4dc50efdf1e3c304d2b668d60b",
+      "rf25_route_review_batch5.json": "4110afa3307576c9e0873d59a8c7f9ad986dd3fc59341a5e1669b9df1060d569",
+      "rf25_route_review_batch6.json": "f1e84c5c6535135162df720db25560864b7501ea281e1870bbb49ff737e16167",
+      "rf25_route_review_batch7.json": "61327adbe7effbe535100d8f7aae103621ef903783330800dd4ff811cb95fa93",
+      "rf25_route_review_batch8_criticalfix.json": "72c31eb9344bcbb7d0af087fd41d418200080b893644801a1e0880b07f0d37ac",
+      "rf25_route_review_batch9_conditions.json": "d81f866baf7c1fe933c223ab59e50024a5fc89d041331f5cdd46c1bfbdc1054f",
+      "rf25_route_review_batch10_case024fix.json": "77e82739c4c233e71c78cd722a77ca15768c2b2c285069fd31d390a75a5e4e50",
+      "rf25_route_review_batch11_case023.json": "d9693aadf45dcc0da81bd3dc9aa968337d8ce9f01c4c618824035731d28cbfbd"
+    },
+    "generator_sha256": "a2f1dcd4f20cdf26b8c31ad12a23d362b8223257b9303ad8685797637adf27de",
+    "audit_sha256": "3b9ac87e33be02ac6a64f39412ab73f898a606680b6c0bf508136aaf97dd7eea",
+    "source_scan_sha256": "fe6ec192be2bc0b6065bfd3a4ea83357d09e25d0ee17fd6e3eaf9185a5d16cbf",
+    "source_review_sha256": "cda68b9c21b717d5f47cbf6858fef1fa77c35261319ef819db90f8177354b5ee",
+    "checked_steps": 321,
+    "pending_steps": 0
+  },
+  "review_policy": {
+    "policy_id": "rf25-supplemented-evidence-assessment/v2",
+    "basis": [
+      "结合路线结构、方法说明、校对后的反应条件与操作、结构核查和 SI，评价当前展示的路线方案。",
+      "Assess the displayed route using its structures, method explanations, reviewed conditions and operations, structure checks and SI."
+    ],
+    "anchors": [
+      "1–2 明确严重问题；3–4 重要疑点；5–6 优缺点并存；7–8 总体可信；9–10 证据充分支持。",
+      "1–2 severe problems; 3–4 substantial concerns; 5–6 mixed strengths and weaknesses; 7–8 broadly credible; 9–10 strongly supported."
+    ],
+    "interpretation": [
+      "证据不足不计为零分或末位。信息充分性与质量分开；SI 是参考，文献收率不代表候选路线预期收率。页面只显示已整理的化学信息，无法可靠补全的字段保持空白。",
+      "Insufficient evidence is neither zero nor last place. Assess information sufficiency separately from quality. SI is a reference; literature yields are not candidate yield predictions. Fields that cannot be completed reliably remain blank."
+    ],
+    "dimensions": {
+      "step_chemical_plausibility": {
+        "label": [
+          "全路线步骤化学合理性",
+          "Chemistry across the route"
+        ],
+        "guide": [
+          "综合整条路线，各步成键与官能团变化是否合理？",
+          "Across the route, are the bond and functional-group changes chemically plausible?"
+        ]
+      },
+      "route_strategy_coherence": {
+        "label": [
+          "路线策略连贯性",
+          "Route strategy"
+        ],
+        "guide": [
+          "断键、片段连接和步骤顺序是否连贯？",
+          "Are the disconnections, fragment assembly and step order coherent?"
+        ]
+      },
+      "selectivity_compatibility_manageability": {
+        "label": [
+          "选择性与兼容性",
+          "Selectivity & compatibility"
+        ],
+        "guide": [
+          "位点、立体选择性与官能团兼容问题是否可管理？",
+          "Are site selectivity, stereoselectivity and compatibility issues manageable?"
+        ]
+      },
+      "overall_advancement_score": {
+        "label": [
+          "总体推进价值",
+          "Advancement value"
+        ],
+        "guide": [
+          "综合现有信息，是否值得继续验证和优化？",
+          "Does the available information justify further validation and optimization?"
+        ]
+      }
+    },
+    "step_assessment": {
+      "required": false,
+      "options": {
+        "plausible": {
+          "label": [
+            "基本合理，可推进",
+            "Plausible; advance"
+          ],
+          "short": [
+            "合理",
+            "Plausible"
+          ],
+          "symbol": "✓",
+          "guide": [
+            "结构变化、所列条件和选择性具有合理依据，值得推进。",
+            "The transformation, listed conditions and selectivity provide a reasonable basis for advancing."
+          ]
+        },
+        "needs_adjustment": {
+          "label": [
+            "需调整后推进",
+            "Adjust before advancing"
+          ],
+          "short": [
+            "需调整",
+            "Adjust"
+          ],
+          "symbol": "△",
+          "guide": [
+            "转化思路可保留，但条件、操作、保护或选择性处理需要修改。",
+            "Retain the transformation idea, but revise conditions, operations, protection or selectivity handling."
+          ]
+        },
+        "chemical_issue": {
+          "label": [
+            "存在明确化学问题",
+            "Specific chemical issue"
+          ],
+          "short": [
+            "明确问题",
+            "Issue"
+          ],
+          "symbol": "!",
+          "guide": [
+            "当前写法存在具体化学障碍，可选填问题类型和理由。",
+            "The displayed step has a specific chemical obstacle; optionally record its type and reason."
+          ]
+        },
+        "insufficient_evidence": {
+          "label": [
+            "信息不足，无法判断",
+            "Insufficient information"
+          ],
+          "short": [
+            "信息不足",
+            "Unknown"
+          ],
+          "symbol": "?",
+          "guide": [
+            "缺少决定性信息，不能可靠判断。",
+            "Decisive information is missing; a reliable judgment is unavailable."
+          ]
+        }
+      },
+      "interpretation": [
+        "步骤简评选填；未评价不代表认可，不换算路线分数。",
+        "Step reviews are optional. Unreviewed does not mean accepted; judgments do not calculate route scores."
+      ]
+    },
+    "single_candidate_rule": "retain_route_assessment_no_ranking",
+    "no_route_rule": "coverage_only_no_scores",
+    "multiple_candidate_rule": "ties_allowed_ranked_or_unrankable_partition",
+    "analysis_rules": [
+      "Evaluate the displayed route with the supplied structures, method explanations, reviewed conditions and operations, structure checks and SI.",
+      "Report each of the four dimensions separately; do not compute an overall mean.",
+      "Keep insufficient evidence separate from unanswered, zero and last place; report its proportion.",
+      "Report method target coverage and route counts; route observations are nested within targets, and reviewers are repeated observations.",
+      "Use shared-target method comparisons only and disclose unequal supplementary information; do not claim a fair comparison of original outputs.",
+      "Single-candidate cases retain descriptive route assessments with ranking not applicable; no-route cases record coverage only.",
+      "Do not treat reaction steps as independent samples; count the displayed reaction nodes in the current package, including nodes with sequential operations.",
+      "Initial impressions and SI comparisons are optional observations, not a second formal score set.",
+      "Report optional step-review coverage and categorical judgments within each route and reviewer; keep unreviewed separate from insufficient evidence, and do not convert judgments into route scores.",
+      "Report SI coverage, missing pages and unconfirmed structure correspondence.",
+      "Expert judgments do not establish experimental success or failure."
+    ]
+  },
+  "policy_source_sha256": "732c7d9ba401550284967f7299efbab54d240ba5a8eb98cecc8468112169f817",
+  "guide_sources": {
+    "integrated_review": "92c7f422b35e8eab0b8d64a05578f80437cc3ad178c65d9c96bf0c33805eb395",
+    "researcher": "97593d2caf50b595f282f7633bcdbc3fd9ad16d97e20b32ca9883e7fecbeb8c4"
+  },
+  "usage_guide_template_sha256": "e40b8e4d7fa5af481762b4220f7714df99911ed09bb043bf46e6989ea6025521",
+  "reading_update_sha256": "996ea2532024b91056a79f2ed443ad7eb83c36c8af1ee36e662a1ba4f2a29fab",
+  "statistics_sha256": "b99c878ff79bf06b734806f42a5bd2700ef10d5072e311afde2f4bd8dd8ade95",
+  "statistics_generator_sha256": "6959cce2e8ae1d37527f8a22374855ed0bdac1ed2d3b481487644b180a5a26d4",
+  "native_explanations": {
+    "sources_sha256": "8bad2645f390706d4864960910e229c7191801c0073365c3c93ea1564ef2d1aa",
+    "audit_sha256": "a5f1331b1abf57456e4f105ca93a4240452b9648f46442eebd1f42d1eca718d6",
+    "extractor_sha256": "4beea109d68828707fa80bdfd5a5ace15e3b52ce2dc609d61d2a5a6123679a4f",
+    "raw_parser_sha256": "0ef04cb03ec8dba84288afee8c22942dbbbde3938b809e0115821af158ec4063"
+  },
+  "mechanism_review": {
+    "schema_version": "rf25-mechanism-review/v1",
+    "audit_sha256": "b4027b96c6503725ac103cb5e372db90118566a0874c5e4e64bfa401618d0ae7",
+    "generator_sha256": "9509e71e2311d4ef61bc84015521d01cd47aac50b41e12729524f02f38bb0fd4",
+    "coverage": {
+      "reviewed_steps": 321,
+      "held_steps": 39,
+      "category_counts": {
+        "direction_needs_independent_evidence": 56,
+        "direction_plausible_condition_unverified": 195,
+        "direction_reviewed_unverified": 69,
+        "chemical_mechanism_conflict": 1
+      }
+    }
+  },
+  "verification_sources": {
+    "verify_rf25_workbench.cjs": "4585360e90062747a8fec29ce9cff5dbb57af91944370b499a0486e52e26bca5",
+    "browser_rf25_workbench.cjs": "ac152b3ec29df1dfcd28bd85114254685ae7e11717328b7829b084485dc3bf68",
+    "verify_rf25_reader_ux.cjs": "3d09d8d85c90db987e8e5c4ef107d3e9866a25ad5c5913069d82eb4f238e0179",
+    "verify_rf25_reading_layout.cjs": "c5ef9b689b317146db8e7020d65ad7673a9dad3786321b1809b7a83a836d70fa",
+    "verify_rf25_step_reviews.cjs": "ec36aaeacf511b413ff5e8bf13a5d5462556150e3e9618f62f24ffbe543fab7e"
+  },
+  "verification_test_sources": {
+    "test_rf25_native_narratives.py": "7c987ce3af682a4b0593482a4aef02f8ae4f804db90f82aa671ee4a34794eb81",
+    "test_rf25_condition_supplement.py": "802638cfab71e361cda0cd0978184d5f30477b2ae05ace3b929ab1c6a3fa209f",
+    "test_rf25_mechanism_review.py": "ce09396507d1c8231889de42ea6372ae32ec999009f68ec07f4c16bd5da47430",
+    "test_rf25_case003_source_revision.py": "b94943dee4dcd32216b713cf87d157f3c97d9b20b572d0baa6f208b870158f6e",
+    "test_rf25_case024_source_revision.py": "ee55bb3182667ad5642812f9267f9273ceb672ec5c30e08c94af67740f07ea71",
+    "test_rf25_critical_source_repairs.py": "4fe8e00082cc87d514a6c52ba3f197adcedd19a5190ca4cd54c1c60ec754b90a",
+    "test_rf25_case018_topology_repair.py": "9c505d2231705ef26018002da6b0744ad065d25faa1ec78eb4494e4e5b20d782",
+    "test_rf25_route_review_batch.py": "31a3b09790f358e61d2b202626747e070abc89466acfc384c3974ae3335814b4",
+    "test_rf25_step_source_resolution.py": "a33911c849a26344f2294c38f5e6f4e69f4352d7840ac43cee9d7fa818f5cb5a",
+    "test_rf25_latest_adoption.py": "c1662742267ad5ee0c397fbaeef8480f3c451b6d1240ddc57a5c50eace7c35f7",
+    "test_rf25_review_statistics.py": "26fcad4d399db1b3fcd5a5ad9bf72f21fc4ce88046b4a8012de2a90bcc2ac2f2"
+  },
+  "coverage_counts": {
+    "cases": 25,
+    "routes": 60,
+    "steps": 523,
+    "recovered_case023_steps": 17
+  },
+  "qa_counts": {
+    "visible_reagent_steps": 210,
+    "narrative_recovered_step_explanation": 417,
+    "narrative_recovered_proposals_unconfirmed_commit": 29
+  },
+  "package_hash": "eb75111def354ec475f4a5df9a22b77841b2cb2da3474aa25c6d411d74549aba",
+  "package_id": "RF25-workbench-eb75111def354ec4"
+}
